@@ -61,3 +61,9 @@ Do not manually edit shared/remote-types.ts, instead edit crates/remote/src/bin/
 - **Qué cambió:** la rama por defecto (main) de este repositorio quedó protegida en GitHub con una regla clásica de protección de rama. La regla impide el force-push y el borrado de main, y se aplica también a los administradores. No exige revisiones ni checks obligatorios, así que el push normal, los PR y las fusiones siguen funcionando igual que antes, también desde Claude Code y los agentes en la nube.
 - **Por qué:** auditoría de solo lectura del bot Guardián de Seguridad (12-dic-2026, 8:44–8:53), aprobada por Germán el 12-dic-2026 a las 8:58 (hora de Bogotá): «Si no rompe nada, adelante, y hay que contarle a Claude».
 - **Regla:** no quitar ni debilitar esta protección sin el OK de Germán.
+
+## Seguridad (12-dic-2026)
+
+- **Qué cambió:** En Configuración > Actions > General, los permisos del flujo de trabajo quedaron en solo lectura (default_workflow_permissions=read) y Actions ya no puede aprobar pull requests (can_approve_pull_request_reviews=false).
+- **Por qué:** auditoría del Guardián de Seguridad, aprobada por Germán el 12-dic-2026.
+- **Regla:** no revertir este cambio sin el OK de Germán. Los pull requests de Dependabot se revisan y se fusionan solo cuando los checks pasan.
